@@ -46,8 +46,8 @@ export default function PrivacyPolicyPage() {
 
       <h2>Cookies and tracking</h2>
       <p>
-        This website does not set cookies, and it does not use advertising or analytics trackers or follow you across
-        other sites.
+        This website uses Google Tag Manager to measure site traffic and improve visitor experience. You can control
+        or disable cookies through your browser settings.
       </p>
 
       <h2>Why we use your information</h2>
